@@ -1,0 +1,11 @@
+Date,Product,Category,Amount,Region
+2023-01-01,Laptop,Electronics,1200,North
+2023-01-02,Desk,Furniture,350,South
+2023-01-03,Monitor,Electronics,250,East
+2023-01-03,Chair,Furniture,150,West
+2023-01-04,Keyboard,Electronics,80,North
+2023-01-05,Mouse,Electronics,40,South
+2023-01-06,Table,Furniture,275,East
+2023-01-07,Printer,Electronics,180,West
+2023-01-08,Lamp,Furniture,90,North
+2023-01-09,Headphones,Electronics,120,South
